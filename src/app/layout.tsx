@@ -46,7 +46,7 @@ export default function RootLayout({
           data-cf-beacon='{"token": "0c6dc822d1694e2f9f0919a5285821f9"}'
           strategy="afterInteractive"
         />
-      </body>
+      <Script src="/public-project-analytics.js" strategy="lazyOnload" /></body>
     </html>
   );
 }
