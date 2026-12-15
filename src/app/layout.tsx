@@ -22,9 +22,26 @@ const notoSansKr = Noto_Sans_KR({
 });
 
 export const metadata: Metadata = {
-  title: '불과 피의 연대기 · 타르가르옌 가문 & 용 계보',
-  description:
-    '하우스 오브 드래곤과 왕좌의 게임 속 타르가르옌 가문의 혈연·혼인·계승 관계와 역대 용들의 기수 계보를 탐색하는 인터랙티브 웹앱',
+  title: "타르가르옌 가문과 용의 계보",
+  description: "『하우스 오브 드래곤』과 『왕좌의 게임』의 타르가르옌 가계도, 용과 기수의 계보를 탐색합니다. 시대별 인물 관계와 흑색파·녹색파를 비교합니다. 스포일러를 포함합니다.",
+  alternates: {
+    canonical: "https://targaryen.nalm.info/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: "nalm",
+    url: "https://targaryen.nalm.info/",
+    title: "타르가르옌 가문과 용의 계보",
+    description: "『하우스 오브 드래곤』과 『왕좌의 게임』의 타르가르옌 가계도, 용과 기수의 계보를 탐색합니다. 시대별 인물 관계와 흑색파·녹색파를 비교합니다. 스포일러를 포함합니다.",
+    images: [{"url": "https://www.nalm.info/assets/work-og/targaryen.png", "alt": "타르가르옌 가문과 용의 계보"}],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "타르가르옌 가문과 용의 계보",
+    description: "『하우스 오브 드래곤』과 『왕좌의 게임』의 타르가르옌 가계도, 용과 기수의 계보를 탐색합니다. 시대별 인물 관계와 흑색파·녹색파를 비교합니다. 스포일러를 포함합니다.",
+    images: ["https://www.nalm.info/assets/work-og/targaryen.png"],
+  },
 };
 
 export default function RootLayout({
